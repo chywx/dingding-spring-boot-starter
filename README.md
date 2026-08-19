@@ -1,3 +1,5 @@
+
+
 # dingding-spring-boot-starter
 > 钉钉报警starter
 >
@@ -50,6 +52,7 @@ sendByPhone(String content, String phone)
 sendByToken(String content, String token) 
 sendByTokenAndPhone(String content, String token, String phone) 
 ```
+> 以上方法均返回 `Map<String, Object>`
 > 方法和说明
 - content 钉钉消息发送的内容
 - token 申请的钉钉token
